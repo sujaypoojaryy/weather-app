@@ -1,10 +1,12 @@
 import { Link } from "@tanstack/react-router";
+import { CloudSun } from "lucide-react";
 
 export function SiteHeader() {
   return (
     <header className="border-b border-border/60 bg-card/50 backdrop-blur">
       <div className="mx-auto flex max-w-6xl flex-wrap items-center justify-between gap-4 px-6 py-4">
-        <Link to="/" className="flex items-center text-foreground">
+        <Link to="/" className="flex items-center gap-2 text-foreground">
+          <CloudSun className="h-6 w-6 text-primary" aria-hidden />
           <span className="text-lg font-semibold tracking-tight">SkyLedger</span>
         </Link>
         <nav className="flex items-center gap-1 text-sm">
