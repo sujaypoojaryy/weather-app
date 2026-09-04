@@ -23,12 +23,6 @@ export function SiteHeader() {
           >
             Saved records
           </Link>
-          <a
-            href="/api/public/health"
-            className="rounded-md px-3 py-2 text-muted-foreground transition-colors hover:bg-accent hover:text-foreground"
-          >
-            API health
-          </a>
         </nav>
       </div>
     </header>
